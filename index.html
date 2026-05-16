@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="sheila">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>GLOW BEAUTY COSMETICS</title>
+
+</head>
+<body>
+    <button onclick="showmessage()"
+        style="background-color: #4CAF50; color: white; padding: 10px;">Click me</button>
+    <script>
+        function showmessage(){
+            alert("Welcome to GLOW BEAUTY COSMETICS");
+        }
+    </script>
+    <div id="main-basket">
+        <div class="nav-menu">
+            <ul>
+                <li><a><i class="fa-solid fa-house"></i>Home</a></li>
+                <li><a href="about.html"><i class="fa-solid fa-circle-info"></i>About us</a></li>
+                <li><a href="products.html"><i class="fa-brands fa-product-hunt"></i>Products</a></li>
+                <li><a href="service.html"><i class="fa-brands fa-servicestack"></i>Services</a></a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-address-book"></i>Contact us</a></a></li>
+
+            </ul>
+        </div>
+        <section class="slider">
+            <button class="prev" onclick="moveslide(-1)"></button>
+            <div class="slides">
+                <img src="IMAGES/HOME.jpg" class="slide" alt="HOME">
+                <img src="IMAGES/PDT.jpg" class="slide" alt="PDT">
+                <img src="IMAGES/abt.jpg" class="slide" alt="abt">
+                <img src="IMAGES/bridal.jpg" class="slide" alt="bridal">
+            </div>
+            <button class="next" onclick="moveslide(1)"></button>
+        </section>
+        <header>GLOW BEAUTY </header>
+        <section class="hero">
+            <h2>Glow naturally with our products</h2>
+            <p>High quality beauty and skincare products for every skin type.</p>
+            <a href="products.html" class]="button"> shop now</a>
+        </section>
+        <section class="categories">
+            <h3>Products</h3>
+            <div>Lip sticks</div>
+            <div>skin care</div>
+            <div>make-up</div>
+            <div>face cream</div>
+            <button class="button"><a href="products.html">Explore products</a></button>
+        </section>
+        <div class="video-container">
+                <video controls>
+                    <source src="love.mp4.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            
+        </div>
+        <section id="about">
+            <h2>About our brand</h2>
+            <p>we provide safe, natural and affordable beauty and skin care products that enchance your glow</p>
+            <a href="about.html" class="button"> read more</a>
+        </section>
+        <section class="offer">
+            <h2>10% OFF first order</h2>
+            <a href="products.html" class="button">shop now</a>
+        </section>
+        <footer>
+            <p>contact; 0743881691/ 0761779942 info@glowbeauty.com</p>
+            <p> &copy; 2026 GlowBeauty Cosmetics</p>
+            <p>All rights reserved.</p>
+        </footer>
+    </div>
+    
+</body>
+</html>

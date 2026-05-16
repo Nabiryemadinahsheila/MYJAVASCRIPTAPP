@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="sheila">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>my webpage</title>
+</head>
+<body>
+    <div id="main-basket">
+        <div class="nav-menu">
+            <ul>
+                <li><a href="index.html"><i class="fa-solid fa-house"></i>Home</a></li>
+                <li><a href="about.html"><i class="fa-solid fa-circle-info"></i>About us</a></li>
+                <li><a><i class="fa-brands fa-product-hunt"></i>Products</a></li>
+                <li><a href="service.html"><i class="fa-brands fa-servicestack"></i>Services</a></a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-address-book"></i>Contact us</a></a></li>
+
+            </ul>
+        </div>
+        <button onclick="darkMode()" 
+        style="background-color: black; color: white; padding: 10px;">Dark Mode</button>
+        <script>
+            function darkMode(){
+                document.body.style.backgroundColor = "black";
+                document.body.style.color = "white";
+            }
+        </script>
+        <section class="products">
+            <div class="product-card">
+                <img src="IMAGES/face cream.jpg" alt="face cream">
+                <h3>Face Cream</h3>
+                <p>Price: ugshs100,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+            <div class="product-card">
+                <img src="IMAGES/foundation.jpg" alt="foundation" >
+                <h3>Foundation</h3>
+                <p>Price: ugshs50,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+            <div class="product-card">
+                <img src="IMAGES/lip gloss.jpg" alt="lip gloss">
+                <h3>Lip Gloss</h3>
+                <p>Price: ugshs20,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+            <div class="product-card">
+                <img src="IMAGES/soap.jpg" alt="soap">
+                <h3>Soap</h3>
+                <p>Price: ugshs15,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+            <div class="product-card">
+                <img src="IMAGES/serum.jpg" alt="serum">
+                <h3>Serum</h3>
+                <p>Price: ugshs80,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+            <div class="product-card">
+                <img src="IMAGES/lip stick.jpg" alt="lip stick">
+                <h3>Lip Stick</h3>
+                <p>Price: ugshs30,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+            <div class="product-card">
+                <img src="IMAGES/body oil.jpg" alt="body oil">
+                <h3>Body Oil</h3>
+                <p>Price: ugshs50,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+            <div class="product-card">
+                <img src="IMAGES/lotion.jpg" alt="lotion">
+                <h3>Body Lotion</h3>
+                <p>Price: ugshs150,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+            <div class="product-card">
+                <img src="IMAGES/toner.jpg" alt="toner">
+                <h3>Toner</h3>
+                <p>Price: ugshs80,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+            <div class="product-card">
+                <img src="IMAGES/eye cream.jpg" alt="eye cream">
+                <h3>Eye Cream</h3>
+                <p>Price: ugshs90,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+             <div class="product-card">
+                <img src="IMAGES/face mask.jpg" alt="face mask">
+                <h3>Face Mask</h3>
+                <p>Price: ugshs10,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+             <div class="product-card">
+                <img src="IMAGES/sun screen.jpg" alt="sun screen">
+                <h3>Sun screen</h3>
+                <p>Price: ugshs90,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+             <div class="product-card">
+                <img src="IMAGES/face wash.jpg" alt="face wash">
+                <h3>Face Wash</h3>
+                <p>Price: ugshs40,000</p>
+                <a href="contact.html" class="button">add to cart</a>
+            </div>
+                <div class="product-card">
+                    <img src="IMAGES/body scrub.jpg" alt="body scrub">
+                    <h3>Body Scrub</h3>
+                    <p>Price: ugshs70,000</p>
+                    <a href="contact.html" class="button">add to cart</a>
+                </div>
+                 <div class="product-card">
+                    <img src="IMAGES/eye shadow.jpg" alt="eye shadow">
+                    <h3>Eye Shadow</h3>
+                    <p>Price: ugshs50,000</p>
+                    <a href="contact.html" class="button">add to cart</a>
+                </div>
+        </section>
+        <button onclick="topFunction()"
+        style="background-color: black; color: white; padding: 10px;">Top</button>
+        <script>
+            function topFunction(){
+                window.scrollTo({top: 0, behavior: 'smooth'});
+            }
+        </script>
+        <footer>
+            <p>contact; 0743881691/ 0761779942</p>
+            <p> &copy; 2026 GlowBeauty Cosmetics</p>
+           <p>All rights reserved.</p>
+        </footer>
+    </div>   
+</body>
+</html>
